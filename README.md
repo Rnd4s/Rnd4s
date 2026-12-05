@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/Kenjaku.png" alt="Kenjaku Banner" style="width: 100%; height: auto;">
+  <img src="./assets/headerprofile.png" alt="header" style="width: 100%; height: auto;">
 </div>
 <br/>
 <p align="left">
@@ -12,18 +12,12 @@
 </p>
 
 ---
-<h2 style="border-bottom: none; padding-bottom: 0;">👨🏻‍💻 SOBRE MIM</h2>
+<h2 style="border-bottom: none; padding-bottom: 0;">>> SOBRE MIM</h2>
 
-<img align="left" src="./assets/Kenjaku_chibi.png" alt="Kenjaku_chibi" width="200" style="max-width: 40%; margin-right: 15px; margin-bottom: 10px;">
+<img align="left" src="./assets/book.png" alt="book_black_white" width="200" style="max-width: 40%; margin-right: 15px; margin-bottom: 10px;">
 
 <p style="margin-bottom: 15px;">
-  👩‍🎓 <strong>Técnico em Internet das Coisas (IoT)</strong> pelo IFTM.
-</p>
-<p style="margin-bottom: 15px;">
-  🎓 <strong>Graduando em Engenharia de Computação</strong> pela Uniube.
-</p>
-<p>
-  🚀 Atualmente focado em <strong>integração de hardware e visão computacional</strong> em projetos institucionais.
+   Hello! <b><i>I'm Rhandal Moura</i></b>, a Computer Engineering student with technical training in the Internet of Things (IoT) from the Federal Institute of Triângulo Mineiro (IFTM). I use this profile to learn about new technologies and academic topics. I'm currently focused on the Java programming language to develop my skills as a programmer.
 </p>
 
 <div style="clear: both;"></div>
@@ -54,11 +48,11 @@
 
 <img 
     align="left" 
-    alt="C" 
-    title="C"
+    alt="Intellij" 
+    title="Intellij"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://icongr.am/devicon/c-original.svg?size=111&color=currentColor" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg"
 />
 
 <img 
