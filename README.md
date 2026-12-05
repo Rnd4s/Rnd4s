@@ -14,7 +14,7 @@
 ---
 <h2 style="border-bottom: none; padding-bottom: 0;">>> SOBRE MIM</h2>
 
-<img align="left" src="./assets/book.jpg" alt="book" width="300" style="max-width: 50%; margin-right: 15px; margin-bottom: 10px;">
+<img align="left" src="./assets/book.jpg" alt="book" width="200" style="max-width: 40%; margin-right: 15px; margin-bottom: 10px;">
 
 <p style="margin-bottom: 15px;">
    Hello! <b><i>I'm Rhandal Moura</i></b>, a Computer Engineering student with technical education in the Internet of Things (IoT) from the Federal Institute of Triângulo Mineiro (IFTM). I use this profile to learn about new technologies and academic topics. I'm currently focused on the Java programming language to develop my skills as a programmer.
